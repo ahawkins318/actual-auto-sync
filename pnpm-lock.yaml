@@ -73,7 +73,7 @@ importers:
 packages:
 
   '@actual-app/api@file:vendor/actual-app-api.tgz':
-    resolution: {integrity: sha512-noWUFBqtw63DGlgp0nzOeLN7I+AYsMuqnCggC0xsMMGb5voG2mehTjtOOP7aRn4T2N+rGYcqPpoOrqyKQGzMRQ==, tarball: file:vendor/actual-app-api.tgz}
+    resolution: {integrity: sha512-pVTbqQr9nTZYb/Dw1CWqGamCQZm8L0DzfIdsKoTfiza3Ig4lSc3wdu2qCC6tMRQINY81gzgbemNRbzCzA+FK8g==, tarball: file:vendor/actual-app-api.tgz}
     version: 26.9.0
     engines: {node: '>=20'}
 
